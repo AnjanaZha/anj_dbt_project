@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+
+# Python / dbt
+.venv/
+target/
+dbt_packages/
+logs/
+
+# Local config / secrets
+profiles.yml
+anjana_dbt_project/profiles.yml
+notes/cli_first_setup.txt
+.user.yml
+
+
